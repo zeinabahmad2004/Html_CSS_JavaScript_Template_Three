@@ -1,0 +1,36 @@
+body{
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    align-items: center;
+    background-color: cadetblue;
+    color: white;
+    font-family: cursive;
+}
+.container{
+    display: flex;
+    gap: 40px;
+}
+.mouse-event{
+    position: relative;
+    border: 1px solid;
+    padding: 20px;
+    text-align: center;
+    min-width: 180px;
+    font-size: 30px;
+}
+@media (max-width:991px) {
+    .container{
+        flex-direction: column;
+    }
+}
+.mouse-event h4{
+    position: absolute;
+    top: -50px;
+    font-size: 14px;
+    left: 50%;
+    transform: translate(-50%);
+    white-space: nowrap;
+    font-weight: 100;
+}
